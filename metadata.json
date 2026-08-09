@@ -1,0 +1,6 @@
+{
+  "name": "Clipper Pro AI",
+  "description": "AI Long-to-Short Video Clipper & Repurposing SaaS for TikTok, Reels, Shorts & Social Media",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
